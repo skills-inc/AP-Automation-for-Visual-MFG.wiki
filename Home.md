@@ -5,4 +5,7 @@ We wanted to create, upload and manage reports and scanned documents and link th
 I will upload the source code as soon as finish the work of making it less "closed".
 For example, removing anything that is hard coded to our environment.
 
+This is the main form
+![AP Automation Main Form](https://raw.githubusercontent.com/skills-inc/AP-Automation-for-Visual-MFG/master/image2020-3-11_12-49-31.png)
+This is where you upload files. When launched from a Macro some of the boxes are filled from the macro.
 
