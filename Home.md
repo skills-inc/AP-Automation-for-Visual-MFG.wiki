@@ -14,9 +14,9 @@ When launched from a Macro some of the boxes are filled from the macro.
 
 ![AP Automation Main Form](https://raw.githubusercontent.com/skills-inc/AP-Automation-for-Visual-MFG/master/AP_Automation_Upload_Form.png)
 
-## **View Form**
+## **View Documents Form**
 
-![AP Automation Main Form](https://raw.githubusercontent.com/skills-inc/AP-Automation-for-Visual-MFG/master/AP_Automation_View_Form.png)
+![AP Automation Main Form](https://raw.githubusercontent.com/skills-inc/AP-Automation-for-Visual-MFG/master/AP_Automation_ViewDocuments_Form.png)
 
 ## **Checks Form**
 
