@@ -24,7 +24,7 @@ When launched from a Macro some of the boxes are filled from the macro.
 
 ## **PO Edit Form**
 
-![AP Automation Main Form](https://raw.githubusercontent.com/skills-inc/AP-Automation-for-Visual-MFG/master/AP_Automation_PO_Edit_Form.png)
+![AP Automation Main Form](https://raw.githubusercontent.com/skills-inc/AP-Automation-for-Visual-MFG/master/AP_Automation_PO_EDIT_Form.png)
 
 ## **Audit Trail Form**
 This is found under the Utilities tab
