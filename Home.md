@@ -6,6 +6,8 @@ I will upload the source code as soon as finish the work of making it less "clos
 For example, removing anything that is hard coded to our environment.
 
 This is the main form
-![AP Automation Main Form](https://raw.githubusercontent.com/skills-inc/AP-Automation-for-Visual-MFG/master/image2020-3-11_12-49-31.png)
+
+![AP Automation Main Form](https://raw.githubusercontent.com/skills-inc/AP-Automation-for-Visual-MFG/master/AP_Automation_Main_Form.png)
+
 This is where you upload files. When launched from a Macro some of the boxes are filled from the macro.
 
